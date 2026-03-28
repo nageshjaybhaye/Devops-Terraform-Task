@@ -73,9 +73,3 @@ After deployment, Terraform outputs:
 - Private subnets for application tier
 - Security groups with minimal required access
 - IAM roles with least privilege
-
-## Notes
-
-- Default instance type is `t3.micro` (free tier eligible in ap-south-1)
-- S3 bucket has versioning and lifecycle policies enabled
-- NAT gateway deployed for private subnet internet access
